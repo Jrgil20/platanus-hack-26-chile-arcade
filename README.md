@@ -1,5 +1,9 @@
 # STACK UP
 
+<p align="center">
+  <a href="https://hack.platan.us/26/arcade/stack-up"><img alt="Jugar STACK UP" src="https://img.shields.io/badge/%E2%96%B6%20JUGAR-STACK%20UP-ff4455?style=for-the-badge" /></a>
+</p>
+
 **Asalto táctico cooperativo para 1 o 2 jugadores** construido en **Phaser 3** dentro de un único archivo [`game.js`](game.js) sin assets externos — cada sprite, efecto CRT, cono de visión y sonido es generado por código.
 
 > Fork de [`platanus-hack/platanus-hack-26-chile-arcade`](https://github.com/platanus-hack/platanus-hack-26-chile-arcade) con la entrega del juego **STACK UP** para el **Platanus Hack 26: Arcade Challenge**. Las reglas originales del reto se conservan en [`docs/CHALLENGE_RULES.md`](docs/CHALLENGE_RULES.md).
